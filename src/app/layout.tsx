@@ -25,9 +25,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}
       >
         {children}
+        <footer className="w-full bg-gray-100 p-4 text-center fixed bottom-0">
+          {/*//© {new Date().getFullYear()} */}© Ansikt nettside
+        </footer>
       </body>
     </html>
   );
